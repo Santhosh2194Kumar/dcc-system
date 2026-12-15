@@ -1,0 +1,386 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<dcc:digitalCalibrationCertificate xmlns:dcc="https://ptb.de/dcc" xmlns:si="https://ptb.de/si" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" schemaVersion="3.3.0" xsi:schemaLocation="https://ptb.de/dcc https://ptb.de/dcc/v3.3.0/dcc.xsd">
+  <dcc:administrativeData>
+    <dcc:dccSoftware>
+      <dcc:software>
+        <dcc:name>
+          <dcc:content lang="en">dcc-builder</dcc:content>
+        </dcc:name>
+        <dcc:release>0.2.0</dcc:release>
+      </dcc:software>
+    </dcc:dccSoftware>
+    <dcc:coreData>
+      <dcc:countryCodeISO3166_1>IN</dcc:countryCodeISO3166_1>
+      <dcc:usedLangCodeISO639_1>en</dcc:usedLangCodeISO639_1>
+      <dcc:mandatoryLangCodeISO639_1>en</dcc:mandatoryLangCodeISO639_1>
+      <dcc:uniqueIdentifier>EL/2026/01234</dcc:uniqueIdentifier>
+      <dcc:receiptDate>2026-12-08</dcc:receiptDate>
+      <dcc:beginPerformanceDate>2026-12-10</dcc:beginPerformanceDate>
+      <dcc:endPerformanceDate>2026-12-11</dcc:endPerformanceDate>
+      <dcc:performanceLocation>laboratory</dcc:performanceLocation>
+    </dcc:coreData>
+    <dcc:items>
+      <dcc:item>
+        <dcc:name>
+          <dcc:content lang="en">Digital Multimeter</dcc:content>
+        </dcc:name>
+        <dcc:description>
+          <dcc:content lang="en">6½-digit bench multimeter</dcc:content>
+        </dcc:description>
+        <dcc:manufacturer>
+          <dcc:name>
+            <dcc:content lang="en">Fluke</dcc:content>
+          </dcc:name>
+        </dcc:manufacturer>
+        <dcc:model>8846A</dcc:model>
+        <dcc:identifications>
+          <dcc:identification>
+            <dcc:issuer>manufacturer</dcc:issuer>
+            <dcc:value>3456789</dcc:value>
+            <dcc:name>
+              <dcc:content lang="en">Serial number</dcc:content>
+            </dcc:name>
+          </dcc:identification>
+          <dcc:identification>
+            <dcc:issuer>customer</dcc:issuer>
+            <dcc:value>QA-DMM-07</dcc:value>
+            <dcc:name>
+              <dcc:content lang="en">Customer ID</dcc:content>
+            </dcc:name>
+          </dcc:identification>
+        </dcc:identifications>
+      </dcc:item>
+    </dcc:items>
+    <dcc:calibrationLaboratory>
+      <dcc:calibrationLaboratoryCode>CC-0000</dcc:calibrationLaboratoryCode>
+      <dcc:contact>
+        <dcc:name>
+          <dcc:content lang="en">Example Calibration Laboratory</dcc:content>
+        </dcc:name>
+        <dcc:eMail>calibration@example.in</dcc:eMail>
+        <dcc:phone>+91 44 0000 0000</dcc:phone>
+        <dcc:location>
+          <dcc:city>Chennai</dcc:city>
+          <dcc:countryCode>IN</dcc:countryCode>
+          <dcc:postCode>600032</dcc:postCode>
+          <dcc:state>Tamil Nadu</dcc:state>
+          <dcc:street>Industrial Estate Road</dcc:street>
+          <dcc:streetNo>12</dcc:streetNo>
+        </dcc:location>
+      </dcc:contact>
+    </dcc:calibrationLaboratory>
+    <dcc:respPersons>
+      <dcc:respPerson>
+        <dcc:person>
+          <dcc:name>
+            <dcc:content lang="en">A. Engineer</dcc:content>
+          </dcc:name>
+        </dcc:person>
+        <dcc:role>Calibration Engineer</dcc:role>
+      </dcc:respPerson>
+      <dcc:respPerson>
+        <dcc:person>
+          <dcc:name>
+            <dcc:content lang="en">B. Manager</dcc:content>
+          </dcc:name>
+        </dcc:person>
+        <dcc:role>Technical Manager</dcc:role>
+        <dcc:mainSigner>true</dcc:mainSigner>
+      </dcc:respPerson>
+    </dcc:respPersons>
+    <dcc:customer>
+      <dcc:name>
+        <dcc:content lang="en">Example Customer Pvt Ltd</dcc:content>
+      </dcc:name>
+      <dcc:location>
+        <dcc:city>Hosur</dcc:city>
+        <dcc:countryCode>IN</dcc:countryCode>
+        <dcc:postCode>635109</dcc:postCode>
+        <dcc:street>SIPCOT Phase II</dcc:street>
+      </dcc:location>
+    </dcc:customer>
+    <dcc:statements>
+      <dcc:statement refType="basic_traceability">
+        <dcc:declaration>
+          <dcc:content lang="en">The measurement results are traceable to the International System of Units (SI) through national measurement standards.</dcc:content>
+        </dcc:declaration>
+      </dcc:statement>
+      <dcc:statement>
+        <dcc:declaration>
+          <dcc:content lang="en">The reported expanded uncertainty is based on a standard uncertainty multiplied by a coverage factor k = 2, providing a coverage probability of approximately 95 %, evaluated according to JCGM 100:2008 (GUM).</dcc:content>
+        </dcc:declaration>
+      </dcc:statement>
+      <dcc:statement>
+        <dcc:declaration>
+          <dcc:content lang="en">The results relate only to the item calibrated. This certificate shall not be reproduced except in full without written approval of the laboratory.</dcc:content>
+        </dcc:declaration>
+      </dcc:statement>
+    </dcc:statements>
+  </dcc:administrativeData>
+  <dcc:measurementResults>
+    <dcc:measurementResult>
+      <dcc:name>
+        <dcc:content lang="en">DC voltage, 10 V range</dcc:content>
+      </dcc:name>
+      <dcc:usedMethods>
+        <dcc:usedMethod>
+          <dcc:name>
+            <dcc:content lang="en">Direct measurement of a voltage applied from a multifunction calibrator</dcc:content>
+          </dcc:name>
+          <dcc:norm>EURAMET Calibration Guide No. 15</dcc:norm>
+        </dcc:usedMethod>
+      </dcc:usedMethods>
+      <dcc:measuringEquipments>
+        <dcc:measuringEquipment>
+          <dcc:name>
+            <dcc:content lang="en">Multifunction calibrator</dcc:content>
+          </dcc:name>
+          <dcc:description>
+            <dcc:content lang="en">Calibration certificate REF/2026/0456, valid until 2027-04-30</dcc:content>
+          </dcc:description>
+          <dcc:manufacturer>
+            <dcc:name>
+              <dcc:content lang="en">Fluke</dcc:content>
+            </dcc:name>
+          </dcc:manufacturer>
+          <dcc:model>5522A</dcc:model>
+          <dcc:identifications>
+            <dcc:identification>
+              <dcc:issuer>manufacturer</dcc:issuer>
+              <dcc:value>1234567</dcc:value>
+              <dcc:name>
+                <dcc:content lang="en">Serial number</dcc:content>
+              </dcc:name>
+            </dcc:identification>
+          </dcc:identifications>
+        </dcc:measuringEquipment>
+      </dcc:measuringEquipments>
+      <dcc:influenceConditions>
+        <dcc:influenceCondition refType="basic_temperature">
+          <dcc:name>
+            <dcc:content lang="en">Ambient temperature</dcc:content>
+          </dcc:name>
+          <dcc:data>
+            <dcc:quantity>
+              <si:real>
+                <si:value>23.0</si:value>
+                <si:unit>\degreecelsius</si:unit>
+                <si:measurementUncertaintyUnivariate>
+                  <si:expandedMU>
+                    <si:valueExpandedMU>1.0</si:valueExpandedMU>
+                    <si:coverageFactor>2</si:coverageFactor>
+                    <si:coverageProbability>0.95</si:coverageProbability>
+                  </si:expandedMU>
+                </si:measurementUncertaintyUnivariate>
+              </si:real>
+            </dcc:quantity>
+          </dcc:data>
+        </dcc:influenceCondition>
+        <dcc:influenceCondition refType="basic_relativeHumidity">
+          <dcc:name>
+            <dcc:content lang="en">Relative humidity</dcc:content>
+          </dcc:name>
+          <dcc:data>
+            <dcc:quantity>
+              <si:real>
+                <si:value>50</si:value>
+                <si:unit>\percent</si:unit>
+                <si:measurementUncertaintyUnivariate>
+                  <si:expandedMU>
+                    <si:valueExpandedMU>10</si:valueExpandedMU>
+                    <si:coverageFactor>2</si:coverageFactor>
+                    <si:coverageProbability>0.95</si:coverageProbability>
+                  </si:expandedMU>
+                </si:measurementUncertaintyUnivariate>
+              </si:real>
+            </dcc:quantity>
+          </dcc:data>
+        </dcc:influenceCondition>
+      </dcc:influenceConditions>
+      <dcc:results>
+        <dcc:result>
+          <dcc:name>
+            <dcc:content lang="en">DC voltage, 10 V range</dcc:content>
+          </dcc:name>
+          <dcc:data>
+            <dcc:list>
+              <dcc:quantity refType="basic_nominalValue">
+                <dcc:name>
+                  <dcc:content lang="en">Nominal value</dcc:content>
+                </dcc:name>
+                <si:realListXMLList>
+                  <si:valueXMLList>1.00000 5.00000 10.0000 -10.0000</si:valueXMLList>
+                  <si:unitXMLList>\volt \volt \volt \volt</si:unitXMLList>
+                </si:realListXMLList>
+              </dcc:quantity>
+              <dcc:quantity refType="basic_measuredValue">
+                <dcc:name>
+                  <dcc:content lang="en">Measured value</dcc:content>
+                </dcc:name>
+                <si:realListXMLList>
+                  <si:valueXMLList>1.00001 5.00004 10.0001 -10.0001</si:valueXMLList>
+                  <si:unitXMLList>\volt \volt \volt \volt</si:unitXMLList>
+                  <si:measurementUncertaintyUnivariateXMLList>
+                    <si:expandedMUXMLList>
+                      <si:valueExpandedMUXMLList>0.000018 0.000065 0.00012 0.00012</si:valueExpandedMUXMLList>
+                      <si:coverageFactorXMLList>2 2 2 2</si:coverageFactorXMLList>
+                      <si:coverageProbabilityXMLList>0.95 0.95 0.95 0.95</si:coverageProbabilityXMLList>
+                    </si:expandedMUXMLList>
+                  </si:measurementUncertaintyUnivariateXMLList>
+                </si:realListXMLList>
+              </dcc:quantity>
+              <dcc:quantity refType="basic_measurementError">
+                <dcc:name>
+                  <dcc:content lang="en">Measurement error</dcc:content>
+                </dcc:name>
+                <si:realListXMLList>
+                  <si:valueXMLList>0.00001 0.00004 0.0001 -0.0001</si:valueXMLList>
+                  <si:unitXMLList>\volt \volt \volt \volt</si:unitXMLList>
+                  <si:measurementUncertaintyUnivariateXMLList>
+                    <si:expandedMUXMLList>
+                      <si:valueExpandedMUXMLList>0.000018 0.000065 0.00012 0.00012</si:valueExpandedMUXMLList>
+                      <si:coverageFactorXMLList>2 2 2 2</si:coverageFactorXMLList>
+                      <si:coverageProbabilityXMLList>0.95 0.95 0.95 0.95</si:coverageProbabilityXMLList>
+                    </si:expandedMUXMLList>
+                  </si:measurementUncertaintyUnivariateXMLList>
+                </si:realListXMLList>
+              </dcc:quantity>
+            </dcc:list>
+          </dcc:data>
+        </dcc:result>
+      </dcc:results>
+    </dcc:measurementResult>
+    <dcc:measurementResult>
+      <dcc:name>
+        <dcc:content lang="en">Resistance, 2-wire</dcc:content>
+      </dcc:name>
+      <dcc:usedMethods>
+        <dcc:usedMethod>
+          <dcc:name>
+            <dcc:content lang="en">Direct measurement of a standard resistor</dcc:content>
+          </dcc:name>
+          <dcc:norm>EURAMET Calibration Guide No. 15</dcc:norm>
+        </dcc:usedMethod>
+      </dcc:usedMethods>
+      <dcc:measuringEquipments>
+        <dcc:measuringEquipment>
+          <dcc:name>
+            <dcc:content lang="en">Multifunction calibrator</dcc:content>
+          </dcc:name>
+          <dcc:description>
+            <dcc:content lang="en">Calibration certificate REF/2026/0456, valid until 2027-04-30</dcc:content>
+          </dcc:description>
+          <dcc:manufacturer>
+            <dcc:name>
+              <dcc:content lang="en">Fluke</dcc:content>
+            </dcc:name>
+          </dcc:manufacturer>
+          <dcc:model>5522A</dcc:model>
+          <dcc:identifications>
+            <dcc:identification>
+              <dcc:issuer>manufacturer</dcc:issuer>
+              <dcc:value>1234567</dcc:value>
+              <dcc:name>
+                <dcc:content lang="en">Serial number</dcc:content>
+              </dcc:name>
+            </dcc:identification>
+          </dcc:identifications>
+        </dcc:measuringEquipment>
+      </dcc:measuringEquipments>
+      <dcc:influenceConditions>
+        <dcc:influenceCondition refType="basic_temperature">
+          <dcc:name>
+            <dcc:content lang="en">Ambient temperature</dcc:content>
+          </dcc:name>
+          <dcc:data>
+            <dcc:quantity>
+              <si:real>
+                <si:value>23.0</si:value>
+                <si:unit>\degreecelsius</si:unit>
+                <si:measurementUncertaintyUnivariate>
+                  <si:expandedMU>
+                    <si:valueExpandedMU>1.0</si:valueExpandedMU>
+                    <si:coverageFactor>2</si:coverageFactor>
+                    <si:coverageProbability>0.95</si:coverageProbability>
+                  </si:expandedMU>
+                </si:measurementUncertaintyUnivariate>
+              </si:real>
+            </dcc:quantity>
+          </dcc:data>
+        </dcc:influenceCondition>
+        <dcc:influenceCondition refType="basic_relativeHumidity">
+          <dcc:name>
+            <dcc:content lang="en">Relative humidity</dcc:content>
+          </dcc:name>
+          <dcc:data>
+            <dcc:quantity>
+              <si:real>
+                <si:value>50</si:value>
+                <si:unit>\percent</si:unit>
+                <si:measurementUncertaintyUnivariate>
+                  <si:expandedMU>
+                    <si:valueExpandedMU>10</si:valueExpandedMU>
+                    <si:coverageFactor>2</si:coverageFactor>
+                    <si:coverageProbability>0.95</si:coverageProbability>
+                  </si:expandedMU>
+                </si:measurementUncertaintyUnivariate>
+              </si:real>
+            </dcc:quantity>
+          </dcc:data>
+        </dcc:influenceCondition>
+      </dcc:influenceConditions>
+      <dcc:results>
+        <dcc:result>
+          <dcc:name>
+            <dcc:content lang="en">Resistance, 2-wire</dcc:content>
+          </dcc:name>
+          <dcc:data>
+            <dcc:list>
+              <dcc:quantity refType="basic_nominalValue">
+                <dcc:name>
+                  <dcc:content lang="en">Nominal value</dcc:content>
+                </dcc:name>
+                <si:realListXMLList>
+                  <si:valueXMLList>1.000000 10.00000 100.0000</si:valueXMLList>
+                  <si:unitXMLList>\kilo\ohm \kilo\ohm \kilo\ohm</si:unitXMLList>
+                </si:realListXMLList>
+              </dcc:quantity>
+              <dcc:quantity refType="basic_measuredValue">
+                <dcc:name>
+                  <dcc:content lang="en">Measured value</dcc:content>
+                </dcc:name>
+                <si:realListXMLList>
+                  <si:valueXMLList>1.000041 10.00038 100.0049</si:valueXMLList>
+                  <si:unitXMLList>\kilo\ohm \kilo\ohm \kilo\ohm</si:unitXMLList>
+                  <si:measurementUncertaintyUnivariateXMLList>
+                    <si:expandedMUXMLList>
+                      <si:valueExpandedMUXMLList>0.000020 0.00019 0.0021</si:valueExpandedMUXMLList>
+                      <si:coverageFactorXMLList>2 2 2</si:coverageFactorXMLList>
+                      <si:coverageProbabilityXMLList>0.95 0.95 0.95</si:coverageProbabilityXMLList>
+                    </si:expandedMUXMLList>
+                  </si:measurementUncertaintyUnivariateXMLList>
+                </si:realListXMLList>
+              </dcc:quantity>
+              <dcc:quantity refType="basic_measurementError">
+                <dcc:name>
+                  <dcc:content lang="en">Measurement error</dcc:content>
+                </dcc:name>
+                <si:realListXMLList>
+                  <si:valueXMLList>0.000041 0.00038 0.0049</si:valueXMLList>
+                  <si:unitXMLList>\kilo\ohm \kilo\ohm \kilo\ohm</si:unitXMLList>
+                  <si:measurementUncertaintyUnivariateXMLList>
+                    <si:expandedMUXMLList>
+                      <si:valueExpandedMUXMLList>0.000020 0.00019 0.0021</si:valueExpandedMUXMLList>
+                      <si:coverageFactorXMLList>2 2 2</si:coverageFactorXMLList>
+                      <si:coverageProbabilityXMLList>0.95 0.95 0.95</si:coverageProbabilityXMLList>
+                    </si:expandedMUXMLList>
+                  </si:measurementUncertaintyUnivariateXMLList>
+                </si:realListXMLList>
+              </dcc:quantity>
+            </dcc:list>
+          </dcc:data>
+        </dcc:result>
+      </dcc:results>
+    </dcc:measurementResult>
+  </dcc:measurementResults>
+<ds:Signature xmlns:ds="http://www.w3.org/2000/09/xmldsig#" Id="sig-cf3a414a69e97963"><ds:SignedInfo xmlns:ds="http://www.w3.org/2000/09/xmldsig#"><ds:CanonicalizationMethod Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#"></ds:CanonicalizationMethod><ds:SignatureMethod Algorithm="http://www.w3.org/2001/04/xmldsig-more#rsa-sha256"></ds:SignatureMethod><ds:Reference Id="ref-doc-cf3a414a69e97963" URI=""><ds:Transforms><ds:Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature"></ds:Transform><ds:Transform Algorithm="http://www.w3.org/TR/2001/REC-xml-c14n-20010315"></ds:Transform></ds:Transforms><ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"></ds:DigestMethod><ds:DigestValue>ZUSaF9RCoZKoQYu6qipzA6gfzBpuGPQa1U9RVln52b4=</ds:DigestValue></ds:Reference><ds:Reference Type="http://uri.etsi.org/01903#SignedProperties" URI="#xades-cf3a414a69e97963"><ds:Transforms><ds:Transform Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#"></ds:Transform></ds:Transforms><ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"></ds:DigestMethod><ds:DigestValue>PFA2wGU6hAzFV14sxv8oFjkh+t5j3k9hQN7DGiaRtZo=</ds:DigestValue></ds:Reference></ds:SignedInfo><ds:SignatureValue Id="sigval-cf3a414a69e97963">r0ibrZelJFNz4b9LSyx0mbGvAwsgQfyGBwD2VDVITxLX1kreeNAvY3WhA6xrXIy8mjV79xSLmUS4MniKiIhM1MlGVD8aW6uNPfaKqtn7U94VW2latUFPu6vXol+Q1CXD4zWiL/1ZVLWbox+sDlqJfu/uBIApLKKiLmAZrUUe8w7SykgfJNfz8uTyE4HYVz/9qLYQM5q5iBuD7TpwcVTnm+B/BfYVfPGKl18vo5vJvx+ti7iWXwl0m/4Fjqg6jVtnryeaFoyaPVavxYCSqsk1LjySNtc8DrOhKR1Vula8QqryALhF7+KOpxgaDcuQzffarhm6EjJKHMDt+hOFaQLHjgbTG/HF1EvO4VdjckEkCOaWu0dy2zE/xcPXWm/EFuw6im7eXYPNXqtFvlMd4D34cW01AAPVXbPgr6IC9DHvVsf78ocDAVuYQAnwhVYFeCRm8/Niz2V85D2RYpVxR3606HlWK1/CWJMv1SLLWEhT8iAYHNLDJnobDfuS/+yjeX7A</ds:SignatureValue><ds:KeyInfo><ds:X509Data><ds:X509Certificate>MIIEczCCAtugAwIBAgIUN26dxYWuVW0TjTGy0qo85OoZoR8wDQYJKoZIhvcNAQELBQAwOjELMAkGA1UEBhMCSU4xFDASBgNVBAoMC1Rlc3QgTGFiIENBMRUwEwYDVQQDDAxUZXN0IFJvb3QgQ0EwHhcNMjYxMjE1MDk1MDA2WhcNMjgxMjE0MDk1MDA2WjBLMQswCQYDVQQGEwJJTjEnMCUGA1UECgweRXhhbXBsZSBDYWxpYnJhdGlvbiBMYWJvcmF0b3J5MRMwEQYDVQQDDApCLiBNYW5hZ2VyMIIBojANBgkqhkiG9w0BAQEFAAOCAY8AMIIBigKCAYEAutmSL47rqxrrHTGEK/ElIAQ30K3De+Pos76h4GAhLkNdXqfCjI2Ri/9jN9CkncCDoKSTyY0UTZwPdwBh3lokl8th6k994DYybgUOP8WaJ+snvi6G+a1BbUT8jHZcaWKWVZLiiClEkjYTrrxIuc3+rpaTfRl2VKcZJVEzhFaqDaVOvi3Mq7EUkFz6ZF+hTZn4eeQa5/lbTyqWNfMFQfwU2tfx5QmUDlfAKH9eq8x7rh6i3BLwCbi300as6tLF8/Zf4sDblBv/E4XXpX/qEHuk0I/Yca9gfAiRFj1E9FeV/YYD/kgJTjoP0TPkkD3ZNAs3/1OJb5ksu3CRPiNf/6Mi5sp+qntJiLj6hIBeufCMhJ/Vor6dU/rYgu8rk5+sCLBHJsRcgbKnBzJjqgwcBY9oBRzvYum4cQPlJ6+q9eT5ecyZjUt4tQn09HN+81/8zmGxY/zoaWH3qZwZl4MgjuEOeY39bJ5aqU8hwpcmUhdd6NWXetdgKRp4w3L8kTJcnwsfAgMBAAGjYDBeMAwGA1UdEwEB/wQCMAAwDgYDVR0PAQH/BAQDAgbAMB0GA1UdDgQWBBT8e+fEvrRDYNVdbg194gGjsZxDUDAfBgNVHSMEGDAWgBS0nZdPUic9v8bl/EAA4gc/U9uPWjANBgkqhkiG9w0BAQsFAAOCAYEATR3OOBG5eOPAioljYXlurLKSFCfKIscqHR34YfBAr57gGPwgGXhvui9fKLNGpQhm0H13ePMoLoRmNduGtxK2RTtJJzwBC+H2lukAMVmvKnw1dXrMBLWA6wc6vmyXpK5jhujWhSYwnTaWw/P/sZFQXJzDFppPX0HRtxV0qJj0s0joyipoIWx7Dfhm8IKoLiH1plcup0c78/i+hnEg+vAWjEgMGWmI2oKABnbaiIoW2TKRumnjV+1rOl44VvoAV33cDlo1TYOPOwYpjin+JthSFIj0KY/acgZVftSSaOLKW+avsm/YL/enoT76tGrSDpbpHp7wk0/NOP5nPGOugZKnH186/qP+3kTZTbuU5gHRO6t5sXcD3k1rFQMAw6QOfqz1tLpYtan5YaNhFukougDrLcWL3sQt9Rfybvw9mlIsatbbhWH4I2j82Qjcm/Di5tuX3BwenOtiLumQ77cwGwtti2JdsVUNmGVTd50rCUWAEv5ktOMrH0/xGb+X4XVP6pkT</ds:X509Certificate></ds:X509Data></ds:KeyInfo><ds:Object><xades:QualifyingProperties xmlns:xades="http://uri.etsi.org/01903/v1.3.2#" Target="#sig-cf3a414a69e97963"><xades:SignedProperties xmlns:xades="http://uri.etsi.org/01903/v1.3.2#" Id="xades-cf3a414a69e97963"><xades:SignedSignatureProperties><xades:SigningTime>2026-12-15T10:03:02Z</xades:SigningTime><xades:SigningCertificateV2><xades:Cert><xades:CertDigest><ds:DigestMethod xmlns:ds="http://www.w3.org/2000/09/xmldsig#" Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"></ds:DigestMethod><ds:DigestValue xmlns:ds="http://www.w3.org/2000/09/xmldsig#">09hU1LU2u6E+w5cfg0c14Rf/wMFMjmZ8S/6b7hgV+Tc=</ds:DigestValue></xades:CertDigest></xades:Cert></xades:SigningCertificateV2></xades:SignedSignatureProperties><xades:SignedDataObjectProperties><xades:DataObjectFormat ObjectReference="#ref-doc-cf3a414a69e97963"><xades:MimeType>text/xml</xades:MimeType></xades:DataObjectFormat></xades:SignedDataObjectProperties></xades:SignedProperties></xades:QualifyingProperties></ds:Object></ds:Signature></dcc:digitalCalibrationCertificate>

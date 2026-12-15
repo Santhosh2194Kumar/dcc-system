@@ -1,0 +1,35 @@
+Official PTB schema files, fetched from www.ptb.de on 2026-12-15 (SHA-256 of the official download):
+b8872150500d2d8bdd66817d27e7ee16b4df7037e803cf316483b98174a7f73f  https://www.ptb.de/dcc/v3.3.0/dcc.xsd
+a6483bc3f22b7a5193912d4699ec2462de4ca3f069762300e4f749e54653a2e8  https://www.ptb.de/si/v2.2.1/SI_Format.xsd
+9dceb6bfebc6672349dcadcca17214ce0c1acb154bfe6dc807121eb3f9024ac3  https://www.ptb.de/si/v2.2.1/qudt/quantitykind.xsd
+b44ee18f3cbf818c09b07f9e1fecd2009d1a580b9fc62776dc5ad6ce7eccedcf  https://www.ptb.de/dcc/d-sig/xmldsig-core-schema.xsd
+
+The files in this folder are identical to these except for the schemaLocation of the imports, changed to local file names so validation works offline:
+
+--- official/dcc.xsd	2026-12-15 14:02:45.976070436 +0530
++++ bundled/dcc.xsd	2026-12-15 15:12:08.117428536 +0530
+@@ -8,11 +8,11 @@
+ 
+     <xs:import
+             namespace="https://ptb.de/si"
+-            schemaLocation="https://ptb.de/si/v2.2.1/SI_Format.xsd"/>
++            schemaLocation="SI_Format.xsd"/>
+ 
+     <xs:import
+         namespace="http://www.w3.org/2000/09/xmldsig#"
+-        schemaLocation="https://www.ptb.de/dcc/d-sig/xmldsig-core-schema.xsd"/>
++        schemaLocation="xmldsig-core-schema.xsd"/>
+ 
+     <xs:annotation>
+         <xs:documentation>
+--- official/SI_Format.xsd	2026-12-15 14:02:45.975903006 +0530
++++ bundled/SI_Format.xsd	2026-12-15 15:12:08.116997930 +0530
+@@ -40,7 +40,7 @@
+     </xs:annotation>
+     
+ 	<!-- Importing used namespaces -->
+-    <xs:import namespace="http://qudt.org/vocab/" schemaLocation="https://www.ptb.de/si/v2.2.1/qudt/quantitykind.xsd"/>
++    <xs:import namespace="http://qudt.org/vocab/" schemaLocation="quantitykind.xsd"/>
+     
+       
+ 

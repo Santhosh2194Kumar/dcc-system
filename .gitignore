@@ -1,0 +1,12 @@
+# build output
+engine/target/
+__pycache__/
+*.pyc
+# never commit signing material or local outputs
+*.key
+*.p12
+*.pfx
+**/pki/
+implementation-check/
+DCC issued/
+.DS_Store

@@ -1,0 +1,92 @@
+# Re-creation of ~/dcc-generator/files/demo_single.xml (2 kg OIML weight) in dcc-builder
+
+[core]
+id         = "13412-adf2-3"
+country    = "DE"
+languages  = ["en"]
+begin_date = 2021-06-01
+end_date   = 2021-06-02
+location   = "laboratory"
+
+[laboratory]
+name         = "Physikalisch-Technische Bundesanstalt (PTB)"
+street       = "Bundesallee"
+street_no    = "100"
+post_code    = "38116"
+city         = "Braunschweig"
+country_code = "DE"
+
+[customer]
+name         = "Customer"
+street       = "Hello Street"
+street_no    = "6"
+post_code    = "10"
+city         = "Braunschweig"
+country_code = "DE"
+
+[[persons]]
+name = "Michael"
+
+[[persons]]
+name        = "Alexander"
+role        = "authorisation of certificate"
+main_signer = true
+
+[[items]]
+name         = "2 kg OIML weight"
+manufacturer = "Weights Co Ltd."
+serial       = "13473h2123f"
+
+# ---- conventional mass
+[[results]]
+name = "conventional mass"
+columns = [
+  { name = "nominal",  label = "Nominal value",     unit = "\\kilogram" },
+  { name = "measured", label = "Conventional mass", unit = "\\kilogram" },
+  { name = "error",    label = "Deviation",         unit = "\\kilogram", derive = "measured - nominal" },
+  { name = "U",        label = "Expanded uncertainty", unit = "\\kilogram" },
+]
+table = """
+nominal  measured     U
+2        2.00000020   0.00000053
+"""
+
+[[results.methods]]
+name = "Determination of the conventional weighing value"
+
+[[results.conditions]]
+name = "Ambient temperature"
+value = "294.05"
+unit = "\\kelvin"
+uncertainty = "0.50"
+ref_type = "basic_temperature"
+
+[[results.conditions]]
+name = "Air density"
+value = "1.1635"
+unit = "\\kilogram\\metre\\tothe{-3}"
+uncertainty = "0.0035"
+ref_type = "mass_airDensity"
+
+[[results.conditions]]
+name = "Relative humidity"
+value = "0.417"
+unit = "\\one"
+uncertainty = "0.020"
+ref_type = "basic_humidityRelative"
+
+# ---- mass
+[[results]]
+name = "mass"
+columns = [
+  { name = "nominal",  label = "Nominal value", unit = "\\kilogram" },
+  { name = "measured", label = "Mass",          unit = "\\kilogram" },
+  { name = "U",        label = "Expanded uncertainty", unit = "\\kilogram" },
+]
+table = """
+nominal  measured    U
+2        1.9999998   0.0000032
+"""
+
+[[results.methods]]
+name = "Determination of the conventional weighing value"

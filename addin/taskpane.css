@@ -1,0 +1,28 @@
+* { box-sizing: border-box; }
+body { font: 13px/1.45 "Segoe UI", -apple-system, Arial, sans-serif; margin: 0; padding: 12px 14px 20px; color: #1f2328; background: #fff; }
+header { display: flex; gap: 10px; align-items: center; border-bottom: 3px solid #1b2a4a; padding-bottom: 10px; margin-bottom: 6px; }
+h1 { font-size: 16px; margin: 0; color: #1b2a4a; }
+.sub { margin: 0; font-size: 11px; color: #666; }
+h2 { font-size: 13px; color: #1b2a4a; margin: 14px 0 6px; }
+section { border-bottom: 1px solid #e3e6ea; padding-bottom: 10px; }
+button { display: block; width: 100%; margin: 6px 0; padding: 8px 10px; border-radius: 4px; border: 1px solid #b7bec8; background: #f6f8fa; font: inherit; cursor: pointer; text-align: left; }
+button:hover { background: #eef1f5; }
+button.primary { background: #1b2a4a; color: #fff; border-color: #1b2a4a; }
+button.primary:hover { background: #26395f; }
+button:disabled { opacity: .55; cursor: default; }
+.hint { font-size: 11px; color: #666; margin: 4px 0 0; }
+.checks { list-style: none; padding: 0; margin: 6px 0 0; }
+.checks li { padding: 3px 0 3px 22px; position: relative; font-size: 12px; }
+.checks li::before { position: absolute; left: 2px; font-weight: 700; }
+.checks li.ok::before { content: "✓"; color: #1e7e34; }
+.checks li.bad { color: #a40e26; font-weight: 600; }
+.checks li.bad::before { content: "✕"; color: #c00000; }
+.checks li.sum { font-weight: 700; padding-left: 0; }
+.checks li.sum::before { content: ""; }
+textarea { width: 100%; height: 160px; font: 11px/1.35 Consolas, Menlo, monospace; margin-top: 6px; border: 1px solid #c9cfd6; border-radius: 4px; padding: 6px; white-space: pre; }
+.ok { color: #1e7e34; font-weight: 600; }
+#status { min-height: 18px; margin: 10px 0 0; font-size: 12px; }
+#status.err { color: #a40e26; font-weight: 600; }
+#status.info { color: #1b2a4a; }
+footer { margin-top: 12px; font-size: 10.5px; color: #888; }
+code{font:11px Consolas,Menlo,monospace;background:#f1f3f5;padding:2px 4px;border-radius:3px;word-break:break-all}

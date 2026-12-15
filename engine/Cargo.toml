@@ -1,0 +1,19 @@
+[package]
+name = "dcc-builder"
+version = "0.2.0"
+edition = "2024"
+
+[dependencies]
+base64 = "0.23.1"
+calamine = "0.40.0"
+krilla = "0.8"
+rsa = { version = "0.10.0", features = ["pkcs1v15", "pkcs5"] }
+serde = { version = "1.0.230", features = ["derive"] }
+sha2 = "0.11.3"
+toml = "1.2.3"
+ttf-parser = "0.25.1"
+x509-cert = { version = "0.3.1", features = ["pem"] }
+
+[profile.release]
+overflow-checks = true   # integer overflow aborts instead of wrapping
+panic = "unwind"

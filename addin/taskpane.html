@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DCC Generator</title>
+  <script src="https://appsforoffice.microsoft.com/lib/1/hosted/office.js"></script>
+  <link rel="stylesheet" href="taskpane.css">
+</head>
+<body>
+  <header>
+    <img src="assets/icon-32.png" alt="" width="28" height="28">
+    <div>
+      <h1>DCC Generator</h1>
+      <p class="sub">Digital Calibration Certificate · PTB DCC 3.3.0</p>
+    </div>
+  </header>
+
+  <section>
+    <h2>1 · Start</h2>
+    <button id="btnNew" class="primary">New DCC workbook</button>
+    <button id="btnAdd">Add DCC sheets to this workbook</button>
+    <p class="hint">Fill the yellow cells (other cells are locked) on Certificate, Persons, Statements, Equipment, Results and Measurements.</p>
+  </section>
+
+  <section>
+    <h2>2 · Check</h2>
+    <button id="btnCheck">Run checks</button>
+    <ul id="checks" class="checks"></ul>
+  </section>
+
+  <section>
+    <h2>3 · Hand over for signing</h2>
+    <button id="btnHandoff" class="primary">Prepare for the signer</button>
+    <div id="handoffBox" hidden>
+      <p id="handoffInfo" class="ok"></p>
+      <p class="hint">The authorised signer creates the signed DCC and the certificate PDF with:<br>
+      <code id="cmd"></code></p>
+    </div>
+    <p class="hint">Only available when every check is OK. Excel on the web downloads the file; in desktop Excel (Mac/Windows) save it with File → Save As under the name shown.</p>
+  </section>
+
+  <p id="status" role="status"></p>
+  <footer>The certificate (signed XML and PDF) is produced by dcc-builder from this workbook. Template version <span id="tplv"></span>.</footer>
+
+  <script src="template.js"></script>
+  <script src="dcc-core.js"></script>
+  <script src="taskpane.js"></script>
+</body>
+</html>

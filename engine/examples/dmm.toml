@@ -1,0 +1,146 @@
+# dcc-builder job file -> Digital Calibration Certificate (DCC v3.3.0)
+# Build with:  dcc-builder build dmm.toml --html
+# Replace every value below with your own. Lines starting with # are comments.
+
+schema = "3.3.0"
+
+[core]
+id           = "EL/2026/01234"          # certificate number -> uniqueIdentifier
+title        = "Calibration Certificate"
+country      = "IN"                     # ISO 3166-1
+languages    = ["en"]                   # ISO 639-1; first one is mandatory unless set below
+receipt_date = 2026-12-08
+begin_date   = 2026-12-10
+end_date     = 2026-12-11
+issue_date   = 2026-12-15
+location     = "laboratory"             # laboratory | customer | laboratoryBranch | customerBranch | other
+
+[laboratory]
+name               = "Example Calibration Laboratory"
+accreditation_code = "CC-0000"
+email              = "calibration@example.in"
+phone              = "+91 44 0000 0000"
+street             = "Industrial Estate Road"
+street_no          = "12"
+city               = "Chennai"
+post_code          = "600032"
+state              = "Tamil Nadu"
+country_code       = "IN"
+
+[customer]
+name         = "Example Customer Pvt Ltd"
+street       = "SIPCOT Phase II"
+city         = "Hosur"
+post_code    = "635109"
+country_code = "IN"
+
+[[persons]]
+name        = "A. Engineer"
+role        = "Calibration Engineer"
+
+[[persons]]
+name        = "B. Manager"
+role        = "Technical Manager"
+main_signer = true
+
+[[items]]
+name         = "Digital Multimeter"
+description  = "6½-digit bench multimeter"
+manufacturer = "Fluke"
+model        = "8846A"
+serial       = "3456789"
+customer_id  = "QA-DMM-07"
+
+[[statements]]
+name     = "Traceability"
+ref_type = "basic_traceability"
+text     = "The measurement results are traceable to the International System of Units (SI) through national measurement standards."
+
+[[statements]]
+name = "Uncertainty"
+text = "The reported expanded uncertainty is based on a standard uncertainty multiplied by a coverage factor k = 2, providing a coverage probability of approximately 95 %, evaluated according to JCGM 100:2008 (GUM)."
+
+[[statements]]
+name = "Validity"
+text = "The results relate only to the item calibrated. This certificate shall not be reproduced except in full without written approval of the laboratory."
+
+# ---------------------------------------------------------------- result 1
+[[results]]
+name                 = "DC voltage, 10 V range"
+coverage_factor      = 2
+coverage_probability = 0.95
+
+# One entry per column. role is inferred from the name (nominal, indicated,
+# error, U ...) or can be set explicitly. 'derive' columns are computed by dcc-builder.
+# The uncertainty column U attaches to 'indicated' and 'error' automatically.
+columns = [
+  { name = "nominal",   label = "Applied value",        unit = "\\volt" },
+  { name = "indicated", label = "UUC reading",          unit = "\\volt" },
+  { name = "error",     label = "Error",                unit = "\\volt", derive = "indicated - nominal" },
+  { name = "U",         label = "Expanded uncertainty", unit = "\\volt" },
+]
+
+# Paste values straight from your worksheet; digits are kept exactly as typed.
+table = """
+nominal   indicated   U
+1.00000   1.00001     0.000018
+5.00000   5.00004     0.000065
+10.0000   10.0001     0.00012
+-10.0000  -10.0001    0.00012
+"""
+
+[[results.methods]]
+name  = "Direct measurement of a voltage applied from a multifunction calibrator"
+norms = ["EURAMET Calibration Guide No. 15"]
+
+[[results.equipment]]
+name         = "Multifunction calibrator"
+manufacturer = "Fluke"
+model        = "5522A"
+serial       = "1234567"
+certificate  = "REF/2026/0456"
+valid_until  = 2027-04-30
+
+[[results.conditions]]
+name        = "Ambient temperature"
+value       = "23.0"
+unit        = "\\degreecelsius"
+uncertainty = "1.0"
+ref_type    = "basic_temperature"
+
+[[results.conditions]]
+name        = "Relative humidity"
+value       = "50"
+unit        = "\\percent"
+uncertainty = "10"
+ref_type    = "basic_relativeHumidity"
+
+# ---------------------------------------------------------------- result 2
+[[results]]
+name = "Resistance, 2-wire"
+
+columns = [
+  { name = "nominal",   label = "Applied value",        unit = "\\kilo\\ohm" },
+  { name = "indicated", label = "UUC reading",          unit = "\\kilo\\ohm" },
+  { name = "error",     label = "Error",                unit = "\\kilo\\ohm", derive = "indicated - nominal" },
+  { name = "U",         label = "Expanded uncertainty", unit = "\\kilo\\ohm" },
+]
+
+table = """
+nominal    indicated   U
+1.000000   1.000041    0.000020
+10.00000   10.00038    0.00019
+100.0000   100.0049    0.0021
+"""
+
+[[results.methods]]
+name  = "Direct measurement of a standard resistor"
+norms = ["EURAMET Calibration Guide No. 15"]
+
+[[results.equipment]]
+name         = "Multifunction calibrator"
+manufacturer = "Fluke"
+model        = "5522A"
+serial       = "1234567"
+certificate  = "REF/2026/0456"
+valid_until  = 2027-04-30
