@@ -1,4 +1,9 @@
-# Third-party material
+# Notices
+
+DCC System © 2026 R.C Research Consultant, MIT Licence (see `LICENSE`).
+The licence below applies to each third-party component instead.
+
+## Third-party material
 
 | Component | Licence | File |
 |---|---|---|

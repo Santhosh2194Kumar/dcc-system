@@ -42,4 +42,6 @@ Version 0.2.0 (engine), template 2.0, add-in 1.0.1. Laboratories using this must
 under their own quality system (ISO/IEC 17025 7.11) before issuing certificates.
 Keys on USB tokens (PKCS#11) are not supported yet.
 
-Third-party licences: see [`NOTICE.md`](NOTICE.md).
+## Licence
+© 2026 R.C Research Consultant. Released under the [MIT Licence](LICENSE).
+Bundled third-party material keeps its own licence (PTB schemas: LGPL-3.0; fonts: OFL 1.1): see [`NOTICE.md`](NOTICE.md).
